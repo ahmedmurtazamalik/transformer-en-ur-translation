@@ -1,0 +1,10 @@
+Write a PyTorch implementation of CycleGAN for unpaired image-to-image translation between two domains, including generators, discriminators, and cycle-consistency loss.
+Add a training loop for CycleGAN with identity loss, adversarial loss, and cycle-consistency loss. Include Adam optimizers, replay buffers, and sample visualization after every few epochs.
+Write a report section explaining CycleGAN’s architecture and results, including how cycle-consistency enforces content preservation during unpaired translation.
+Add a discussion on qualitative results from CycleGAN training, referencing sample images that show visual improvements over epochs.
+Implement a Transformer from scratch in PyTorch for English-to-Urdu translation using the Kaggle parallel dataset. Include positional encodings, label smoothing, and learning rate scheduling.
+Add BLEU score evaluation to assess translation quality and show how unigram to 4-gram BLEU scores evolve across epochs.
+Generate a LaTeX section for a report describing this Transformer-based English-to-Urdu translation experiment trained from scratch, including dataset, architecture, hyperparameters, training results, BLEU evaluation, and sample translations.
+Implement a Diffusion Transformer (DiT) for class-conditional image generation on CIFAR-10 (cats vs dogs). Include diffusion steps, v-prediction objective, regularization, and EMA updates.
+Generate a LaTeX section describing a DiT model trained for 200 epochs on CIFAR-10 cats vs dogs. Include tables for training configuration and final metrics, and figures for training loss and generated samples.
+Combine CycleGAN, Transformer, and DiT experiments into a unified LNCS-style LaTeX report with abstract, methodology, results, and discussion for each task, emphasizing architectural differences and comparative observations.
